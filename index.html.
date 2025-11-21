@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REVIVE - Tienda de Ropa</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      letter-spacing: 3px;
+    }
+    nav {
+      background: #222;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container {
+      padding: 30px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.03);
+    }
+    .card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+    .card-body {
+      padding: 15px;
+      text-align: center;
+    }
+    .card-body h3 {
+      margin: 10px 0;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 18px;
+      background: #111;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    footer {
+      margin-top: 40px;
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    REVIVE - Moda Sustentable
+  </header>
+
+  <nav>
+    <a href="#buzos">Buzos</a>
+    <a href="#pantalones">Pantalones</a>
+    <a href="#camisetas">Camisetas</a>
+  </nav>
+
+  <section id="buzos" class="container">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab" alt="Buzo Unisex" />
+      <div class="card-body">
+        <h3>Buzo Oversize</h3>
+        <p>$89.900 COP</p>
+        <a class="btn">Comprar</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1543083115-638c32cd3d43" alt="Buzo deportivo" />
+      <div class="card-body">
+        <h3>Buzo Deportivo</h3>
+        <p>$99.900 COP</p>
+        <a class="btn">Comprar</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="pantalones" class="container">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1586790784410-4c4d7e9d9c49" alt="Pantalón Cargo" />
+      <div class="card-body">
+        <h3>Pantalón Cargo</h3>
+        <p>$119.900 COP</p>
+        <a class="btn">Comprar</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1551854838-f4476a2f1c32" alt="Jeans Clásicos" />
+      <div class="card-body">
+        <h3>Jeans Clásicos</h3>
+        <p>$129.900 COP</p>
+        <a class="btn">Comprar</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="camisetas" class="container">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b" alt="Camiseta Básica" />
+      <div class="card-body">
+        <h3>Camiseta Básica</h3>
+        <p>$49.900 COP</p>
+        <a class="btn">Comprar</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f" alt="Camiseta Estampada" />
+      <div class="card-body">
+        <h3>Camiseta Estampada</h3>
+        <p>$59.900 COP</p>
+        <a class="btn">Comprar</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 REVIVE - Moda Sustentable | Todos los derechos reservados
+  </footer>
+</body>
+</html>
